@@ -1,0 +1,12 @@
+node_modules/
+private.json
+profiles.json
+videos/
+*.pem
+*.key
+*.pfx
+*.log
+.env*
+*LINK.txt
+dist/
+build/
