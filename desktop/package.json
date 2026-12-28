@@ -1,0 +1,28 @@
+{
+  "name": "watch-together",
+  "version": "1.2.0",
+  "description": "Private watch party client",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0"
+  },
+  "build": {
+    "appId": "local.watchtogether.client",
+    "productName": "WatchTogether",
+    "win": {
+      "target": "portable"
+    },
+    "directories": {
+      "output": "../../outputs/WatchTogether/Windows-1.2"
+    },
+    "compression": "normal"
+  }
+}
